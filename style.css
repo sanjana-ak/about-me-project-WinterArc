@@ -1,0 +1,137 @@
+/* General styling */
+body {
+    background-color: #FAF9F6; /* Creamy background */
+    color: #333333;
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #B2C8BA; /* Sage green */
+    color: #333333;
+    text-align: center;
+    padding: 30px 10px;
+    border-bottom: 3px solid #C7A17A; /* Warm brown accent */
+}
+
+header h1 {
+    font-family: 'Sacramento', cursive;
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+
+/* Profile section */
+.profile {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #F4C2C2; /* Blush pink border */
+    box-shadow: 0 4px 10px rgba(178, 200, 186, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.profile-pic:hover {
+    transform: scale(1.05);
+}
+
+/* Hobbies section */
+.hobbies {
+    background-color: #FFFFFF;
+    border: 2px solid #F4C2C2;
+    border-radius: 15px;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(178, 200, 186, 0.3);
+    text-align: center;
+}
+
+.hobbies h2 {
+    color: #C7A17A;
+}
+
+.hobbies ul {
+    list-style: none;
+    padding: 0;
+}
+
+.hobbies li {
+    padding: 8px 0;
+}
+
+/* Link section */
+.link {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.link a {
+    color: #B2C8BA;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.link a:hover {
+    color: #C7A17A;
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #B2C8BA;
+    color: #333333;
+    text-align: center;
+    padding: 15px;
+    border-top: 3px solid #C7A17A;
+    font-size: 0.95em;
+}
+
+/* Corner decorations */
+.corner {
+    position: fixed;
+    width: 80px;
+    height: auto;
+    opacity: 0.9;
+    z-index: 10;
+}
+
+.top-right {
+    top: 10px;
+    right: 10px;
+}
+
+.bottom-left {
+    bottom: 10px;
+    left: 10px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2em;
+    }
+    .profile-pic {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+
+
+
